@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Craig Niven: why I do it</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: first person, a point of view, not a CV
+   IDEA: an argument in five parts, each a heading that states its point
+   PICTURE: the two-routes comparison and the green dashboard, red P&L line
+   COLOUR and TYPE: white, black, cobalt accent, green and red only for the hook; DM Sans
+   LAYOUT: one column of bands, the comparison as two side-by-side panels */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#eef0f6);--soft:light-dark(#5a6070,#a3a9b8);--acc:light-dark(#1240e0,#7d9bff);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d9deea,#262d44);--grn:light-dark(#127a3c,#5fd38d);--red:light-dark(#c0262d,#ff7a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1000px;margin:0 auto}
+.band+.band{border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
+p{margin:0 0 14px;max-width:68ch}.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top .who{font-size:15px;font-weight:600;margin-bottom:clamp(28px,5vw,56px)}
+.top h1{font-size:clamp(34px,6vw,68px);font-weight:700;line-height:1.05}
+.top .ans{font-size:clamp(18px,2.2vw,23px);margin:20px 0 0;max-width:46ch}
+.top .ans strong{color:var(--acc);font-weight:600}
+.top .note{margin-top:28px}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="who">Craig Niven</div>
+  <h1>&ldquo;Why is this taking so long?&rdquo;</h1>
+  <p class="ans">Because there's <strong>unknown complexity</strong> in the business, and it has to be fixed before the opportunity can be realised. I find the problem, not the symptom.</p>
+  <p class="note">Last updated 8 December 2026</p>
+</div></header>
+
+<style>
+.hook{background:var(--zone)}
+.hook .line{font-size:clamp(30px,5vw,56px);font-weight:700;line-height:1.05;margin-bottom:20px}
+.hook .g{color:var(--grn)}.hook .r{color:var(--red)}
+</style>
+<section class="band hook"><div class="wrap">
+  <div class="line"><span class="g">Green dashboard.</span><br><span class="r">Red P&amp;L.</span></div>
+  <p>Every dashboard number pointing up, and the P&amp;L pointing down. I see it again and again. It happens when a business manages what's easy to measure, not what actually drives the result.</p>
+  <p>Acquisition is easy to talk about every day: how much did we spend on that channel, and what's the cost per acquisition? Retention gets reduced to email performance, because email shows a customer response you can report on. Agencies have built themselves around those short-term, easy-to-explain numbers. Sending more emails and expecting a better result is close to the definition of insanity.</p>
+</div></section>
+
+<style>
+.whys{display:grid;gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.whys li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.whys .y{font-weight:600}.whys .h{color:var(--soft);text-decoration:line-through;text-decoration-color:var(--line)}
+.whys .k{grid-column:1/-1;font-size:15px;color:var(--soft);margin-top:-8px}
+@media(max-width:600px){.whys li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>I don't want to know how things happen. I want to know why.</h2>
+  <p>I don't take the brief at face value. Email might be the right answer. It just has no justification until someone has asked why customers are leaving.</p>
+  <ul class="whys">
+    <li><span class="y">Why are customers leaving?</span><span class="h">How do we send better emails?</span>
+      <span class="k">The system might be booting them out, and no email saves that customer: fix the payment flow. They might be bored of the product: add a swap at the point they drop off. Or the habit was never set, or they were sent too much product.</span></li>
+    <li><span class="y">Why would a European fan watch at all?</span><span class="h">How do we sell more live games?</span>
+      <span class="k">NFL Game Pass was run from the US, where live games are the hero. In the UK they kick off at one in the morning. We built a cheaper package around replays and brought far more customers onto the platform.</span></li>
+    <li><span class="y">Should this process exist?</span><span class="h">How do we automate it?</span>
+      <span class="k">Automation only works when someone understands the process end to end. First ask whether it should exist, then which parts should, and only then how to automate it.</span></li>
+  </ul>
+</div></section>
+
+<style>
+.gapb{background:var(--zone)}
+.ends{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}
+.end{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}
+.end h3{font-size:18px;margin-bottom:8px}.end p{font-size:15px;margin:0}
+.end.mid{border-color:var(--acc)}.end.mid h3{color:var(--acc)}
+@media(max-width:760px){.ends{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gapb"><div class="wrap">
+  <h2>The problem sits in the gap nobody is looking at</h2>
+  <p>A founder or CEO wants something done, and the whole team pivots to deliver it. Then the next idea arrives before the last one is finished. Over time the operational complexity compounds, especially in subscription businesses, though not only there.</p>
+  <div class="ends">
+    <div class="end"><h3>At the top</h3><p>Impatience to go faster. Opportunities taking so long that they've been and gone.</p></div>
+    <div class="end mid"><h3>In the middle</h3><p>Every idea delivered to 80% before the next one lands. Nobody owns how the engine actually runs.</p></div>
+    <div class="end"><h3>At the bottom</h3><p>Impatience too. People clear on their own part of the process, building around complexity, often without knowing why.</p></div>
+  </div>
+  <p>It's nobody's fault. In hypergrowth it's expected. But if nobody looks after the engine, it breaks. It's like driving the same reliable car for 20 years without changing the oil or taking it for an MOT, then getting annoyed when it stops.</p>
+  <p>I talk to the team, from the long-serving people who know how everything really runs, and I understand what the top wants to achieve. Then I bridge the gap between strategy and execution. I'm not there to slow the CEO down. I'm there to explain why it's taking so long, and fix it.</p>
+</div></section>
+
+<style>
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.route{border:1px solid var(--line);border-radius:6px;padding:20px}
+.route.me{border:2px solid var(--acc)}
+.route h3{font-size:20px;margin-bottom:12px}.route.me h3{color:var(--acc)}
+.route .lab{font-size:13px;font-weight:600;color:var(--soft);margin:14px 0 6px}
+.route ul{margin:0;padding-left:20px;font-size:15px}.route li{margin-bottom:4px}
+@media(max-width:760px){.routes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Same brief, two routes</h2>
+  <p>The brief: <strong>&ldquo;We need to improve our LTV:CAC.&rdquo;</strong></p>
+  <div class="routes">
+    <div class="route">
+      <h3>The usual route</h3>
+      <div class="lab">What happens</div>
+      <ul><li>Look at blended media spend.</li><li>Back the paid and organic channels that bring in new customers most cheaply.</li><li>Add an email onboarding programme.</li></ul>
+      <div class="lab">Six months on</div>
+      <ul><li>More email campaigns.</li><li>A green dashboard and a red P&amp;L.</li><li>A growing reliance on the agency, now on retainer.</li><li>A more complex tech set-up.</li><li>Confused teams, and no real understanding of how the business is performing.</li></ul>
+    </div>
+    <div class="route me">
+      <h3>My route</h3>
+      <div class="lab">What happens</div>
+      <ul><li>Judge acquisition cost against long-term retention and payback, so the right channels get chosen.</li><li>Check the system for operational conflicts: payments, billing, entitlements, product boredom, customer feedback, customer service.</li><li>Find exactly where the pinch point in each problem process comes from.</li></ul>
+      <div class="lab">Six months on</div>
+      <ul><li>A much cleaner operation.</li><li>A clear, achievable growth strategy.</li><li>The metrics that actually matter, understood.</li><li>A team with time freed up to drive the business forward, not just keep it afloat.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.costs{columns:2;column-gap:32px;padding-left:20px;margin:16px 0 0}.costs li{break-inside:avoid;margin-bottom:8px}
+@media(max-width:600px){.costs{columns:1}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>What it costs a business that only asks how</h2>
+  <ul class="costs">
+    <li>No real understanding of how things actually work.</li>
+    <li>A constant conversation about headline metrics, with no depth on the underlying problem.</li>
+    <li>Action biased towards what the founder, or the in-house expert, already understands.</li>
+    <li>A complex system underneath, with AI added where it isn't needed.</li>
+    <li>Single points of failure, and people checking their own homework.</li>
+    <li>Teams firefighting every issue as a crisis, with no time to improve the system.</li>
+  </ul>
+</div></section>
+
+<style>
+.who2{background:var(--zone)}
+</style>
+<section class="band who2"><div class="wrap">
+  <h2>Who I work with</h2>
+  <p>Founders, CEOs and MDs: the people accountable for the P&amp;L, who see it turn red first. There's a growing gap between the people accountable for performance and an understanding of how their business actually runs. That gap is where I work.</p>
+  <p style="margin-top:20px"><a href="../" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:6px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none">&larr; Back to V1</a></p>
+</div></section>
+
+</body>
+</html>
