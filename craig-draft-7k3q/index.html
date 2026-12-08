@@ -29,7 +29,8 @@ h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-0.01em;line-
 <style>
 .top{border-bottom:1px solid var(--line)}
 .top .who{font-size:15px;font-weight:600;margin-bottom:clamp(28px,5vw,56px)}
-.top h1{font-size:clamp(32px,5.2vw,52px);font-weight:600;max-width:20ch}
+.top h1{font-size:clamp(30px,5.6vw,64px);font-weight:700;line-height:1.05}
+@media(min-width:601px){.top h1{white-space:nowrap}}
 .top .forl{margin:28px 0 8px;font-weight:600}
 .top .for{padding-left:22px;margin:0;display:grid;gap:6px;max-width:62ch}
 .top .for li{font-size:clamp(16px,1.8vw,18px)}
@@ -38,34 +39,36 @@ h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-0.01em;line-
 </style>
 <header class="band top"><div class="wrap">
   <div class="who">Craig Niven</div>
-  <h1>I find the problem, not the symptom.</h1>
+  <h1>Find the problem, not the symptom.</h1>
   <p class="forl">It's for:</p>
   <ul class="for">
     <li>Businesses running on assumptions and a false narrative.</li>
     <li>Businesses that know they don't know what they don't know.</li>
     <li>Businesses moving from scale-up to enterprise on infrastructure built as a series of patches.</li>
   </ul>
-  <p class="note">Last updated 8 December 2026.</p>
+  <p class="note">Last updated 8 December 2026</p>
 </div></header>
 
 <style>
 .areas{background:var(--zone)}
-.areas h2{font-size:clamp(24px,3vw,32px);margin-bottom:24px}
+.areas h2{font-size:clamp(24px,3vw,32px);margin-bottom:12px}
+.areas .lead{max-width:65ch;margin:0 0 24px;font-size:17px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .area{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px}
 .area .h{grid-row:span 2}
 .area .k{font-size:13px;color:var(--acc);font-weight:600}
 .area h3{font-size:21px;margin:6px 0 10px}
 .area p{margin:0;color:var(--soft);font-size:14px}
-.area p.d{color:var(--ink);font-size:15px;margin-bottom:14px}
+.area p.d{color:var(--ink);font-size:15px}
 @media(max-width:760px){.area{grid-template-columns:minmax(0,1fr)}.area .h{grid-row:auto;margin-bottom:8px}}
 </style>
 <section class="band areas"><div class="wrap">
   <h2>Where I come in</h2>
+  <p class="lead">My career has given me a particular way of looking at a business. I use it to help growing brands fix how they're structured and get more value to their customers. I specialise in direct to consumer, after years inside some of the world's largest media brands.</p>
   <div class="grid">
-    <div class="area"><div class="h"><div class="k">Exploration</div><h3>Value you've missed or misread</h3></div><p class="d">For when the business has settled on a story about what's wrong, or hasn't looked properly at what it's sitting on. I reframe the question, get the context, and talk to the long-serving people who know how it all really runs. What comes out is value that was already there, credited to the wrong thing.</p><p>Sky on demand, NFL Game Pass highlights, TLS, the Mail, Intermedia.</p></div>
-    <div class="area"><div class="h"><div class="k">Turnaround</div><h3>An engine holding you back</h3></div><p class="d">For when the business has outgrown how it runs: systems and ways of working built up as a series of patches, often on the move from scale-up to enterprise. I find where the engine is failing and lead the fix: structure and process, the metrics that matter, checkout, payments, fulfilment, suppliers and agencies.</p><p>TLS, the Mail, Future.</p></div>
-    <div class="area"><div class="h"><div class="k">Review</div><h3>An independent check before a big call</h3></div><p class="d">For when a board meeting, an investor conversation or a raise is coming. I check whether the numbers and the story behind them hold up, and say plainly where they don't, before someone else does.</p><p>Intermedia, Hormona, FILDI audits, investor readiness.</p></div>
+    <div class="area"><div class="h"><div class="k">Exploration</div><h3>Value you've missed or misread</h3></div><p class="d">For when the business has settled on a story about what's wrong, or hasn't looked properly at what it's sitting on. I reframe the question, get the context, and talk to the long-serving people who know how it all really runs. What comes out is value that was already there, credited to the wrong thing.</p></div>
+    <div class="area"><div class="h"><div class="k">Turnaround</div><h3>An engine holding you back</h3></div><p class="d">For when the business has outgrown how it runs: systems and ways of working built up as a series of patches, often on the move from scale-up to enterprise. I find where the engine is failing and lead the fix: structure and process, the metrics that matter, checkout, payments, fulfilment, suppliers and agencies.</p></div>
+    <div class="area"><div class="h"><div class="k">Review</div><h3>An independent check before a big call</h3></div><p class="d">For when a board meeting or an investor conversation is coming. I check whether the story matches the numbers, and find where there are problems or opportunities for further growth.</p></div>
   </div>
 </div></section>
 
