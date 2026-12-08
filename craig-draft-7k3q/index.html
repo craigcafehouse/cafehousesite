@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Craig Niven: working draft</title>
+<meta name="claude:search" content="A one-page working draft of a consultant's personal website, laid out as a mood board and CV. It has a headline statement with the kinds of business it is for, three areas of work with a short explanation of each, and a table of past work showing the problem as briefed, the problem found and what changed. Plain black on white with a single blue accent, like a typeset memo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain working draft, a memo a coach reads in two minutes
+   IDEA: an annotated proof sheet, gaps marked in the margin
+   PICTURE: the headline itself, set large, with the gap between brief and finding as the visual
+   COLOUR and TYPE: white, black, cobalt accent; DM Sans throughout
+   LAYOUT: one column, a band per site section, table for past work */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#eef0f6);--soft:light-dark(#5a6070,#a3a9b8);--acc:light-dark(#1240e0,#7d9bff);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d9deea,#262d44);--gap:light-dark(#a33a00,#ffb38a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1000px;margin:0 auto}
+.note{font-size:13px;color:var(--soft)}.gap{color:var(--gap);font-style:italic}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .who{font-size:15px;font-weight:600;margin-bottom:clamp(28px,5vw,56px)}
+.top h1{font-size:clamp(32px,5.2vw,52px);font-weight:600;max-width:20ch}
+.top .forl{margin:28px 0 8px;font-weight:600}
+.top .for{padding-left:22px;margin:0;display:grid;gap:6px;max-width:62ch}
+.top .for li{font-size:clamp(16px,1.8vw,18px)}
+.top .for li::marker{color:var(--acc)}
+.top .note{margin-top:28px}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="who">Craig Niven</div>
+  <h1>I find the problem, not the symptom.</h1>
+  <p class="forl">It's for:</p>
+  <ul class="for">
+    <li>Businesses running on assumptions and a false narrative.</li>
+    <li>Businesses that know they don't know what they don't know.</li>
+    <li>Businesses moving from scale-up to enterprise on infrastructure built as a series of patches.</li>
+  </ul>
+  <p class="note">Last updated 8 December 2026.</p>
+</div></header>
+
+<style>
+.areas{background:var(--zone)}
+.areas h2{font-size:clamp(24px,3vw,32px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.area{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px}
+.area .h{grid-row:span 2}
+.area .k{font-size:13px;color:var(--acc);font-weight:600}
+.area h3{font-size:21px;margin:6px 0 10px}
+.area p{margin:0;color:var(--soft);font-size:14px}
+.area p.d{color:var(--ink);font-size:15px;margin-bottom:14px}
+@media(max-width:760px){.area{grid-template-columns:minmax(0,1fr)}.area .h{grid-row:auto;margin-bottom:8px}}
+</style>
+<section class="band areas"><div class="wrap">
+  <h2>Where I come in</h2>
+  <div class="grid">
+    <div class="area"><div class="h"><div class="k">Exploration</div><h3>Value you've missed or misread</h3></div><p class="d">For when the business has settled on a story about what's wrong, or hasn't looked properly at what it's sitting on. I reframe the question, get the context, and talk to the long-serving people who know how it all really runs. What comes out is value that was already there, credited to the wrong thing.</p><p>Sky on demand, NFL Game Pass highlights, TLS, the Mail, Intermedia.</p></div>
+    <div class="area"><div class="h"><div class="k">Turnaround</div><h3>An engine holding you back</h3></div><p class="d">For when the business has outgrown how it runs: systems and ways of working built up as a series of patches, often on the move from scale-up to enterprise. I find where the engine is failing and lead the fix: structure and process, the metrics that matter, checkout, payments, fulfilment, suppliers and agencies.</p><p>TLS, the Mail, Future.</p></div>
+    <div class="area"><div class="h"><div class="k">Review</div><h3>An independent check before a big call</h3></div><p class="d">For when a board meeting, an investor conversation or a raise is coming. I check whether the numbers and the story behind them hold up, and say plainly where they don't, before someone else does.</p><p>Intermedia, Hormona, FILDI audits, investor readiness.</p></div>
+  </div>
+</div></section>
+
+<style>
+.work h2{font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+.work .intro{color:var(--soft);margin:0 0 24px;max-width:65ch}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--soft);padding:0 12px 10px 0;border-bottom:2px solid var(--ink)}
+td{vertical-align:top;padding:14px 12px 14px 0;border-bottom:1px solid var(--line)}
+td:first-child{font-weight:600;width:22%}
+td:nth-child(3){color:var(--acc)}
+th.tk,td.tk{text-align:center;width:7%;padding-right:4px;font-size:13px}td.tk .y{color:var(--acc);font-size:20px;font-weight:600}
+@media(min-width:601px){th.tk{writing-mode:vertical-rl;transform:rotate(180deg);height:96px;vertical-align:bottom;padding:0 0 10px}}
+@media(max-width:600px){td.tk{text-align:start}td.tk:has(.n){display:none}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft);font-weight:500;font-size:13px}}
+</style>
+<section class="band work"><div class="wrap">
+  <h2>Past work</h2>
+  <p class="intro">What they told me was wrong, where it actually was, and what changed.</p>
+  <table class="stack">
+    <thead><tr><th>Company</th><th>As briefed</th><th>What I found</th><th>What changed</th><th class="tk">Exploration</th><th class="tk">Turnaround</th><th class="tk">Review</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div></section>
+
+<script>
+{
+const T='To add';
+const rows=[
+ ['NFL Game Pass','We need to grow our European presence and promote our content to European audiences.','A global strategy that wasn’t regionalised. Value credited to live games when it sat in replays and highlights.','Rebuilt around highlights for European audiences. Record growth.'],
+ ['Sky Sports','We need to find ways of promoting our content to customers to keep them stickier.','The value of on-demand was misattributed.','On demand pushed alongside live. VOD is now used as a key benefit.'],
+ ['TLS (News UK)','“We have an acquisition problem.”','Retention, broken systems, illegitimate free subscriptions, and content that was misunderstood.','Rebuilt from the ground up: checkout, website, payments, fulfilment, systems. A shop and a book line launched on the brand. P&L back to break-even.'],
+ ['Future','We\u2019re losing customers and we don\u2019t know why.','Operational structure and process. Payment processing was losing around 40% of customers.','Roles changed to fix the whole ecosystem: checkout, fulfilment, billing. Process mapping for audit. Digital subscriptions launched.'],
+ ['Intermedia','We\u2019re growing and we need to improve our processes.','Weak finance controls, a tech and ops team treating every issue as a crisis, and plans to automate a business nobody fully understood.','More robust, independent checks. Process mapping ahead of AI automation. New operating infrastructure.'],
+ ['The Mail','We need to pay more attention to our existing customers.','A broken system kicking out 30% of customers who didn’t want to leave.','New retention and operations functions, metrics that matter, structure and process.'],
+ ['Hormona','Our reporting looks wrong. We don\u2019t believe our numbers.','The reporting was right. The assumption behind it was wrong.','Ratified figures, with explanation, context and detail.'],
+ ['FILDI audits: Hunter & Gather, Phizz, Press, Chimney Fire Coffee, Health Nag and others','Retention is the problem and needs fixing.','Over-reliance on customer acquisition and rapid product development.','More focus on existing customer experience and retention. Better operating infrastructure. Less reliance on emails for retention. A balanced view of acquisition and existing customers.']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cell=(v,l)=>`<td data-l="${l}">${v===T?`<span class="gap">${T}</span>`:esc(v)}</td>`;
+const L=['Company','As briefed','What I found','What changed'];
+const F=[[1,1,0],[1,0,0],[1,1,0],[1,1,0],[1,0,1],[1,0,1],[0,0,1],[1,1,1]];
+const K=['Exploration','Turnaround','Review'];
+const tick=(f,i)=>`<td class="tk" data-l="${K[i]}">${f?'<span class="y" aria-label="Yes">\u2713</span>':'<span class="n" aria-label="No"></span>'}</td>`;
+document.getElementById('rows').innerHTML=rows.map((r,j)=>`<tr>${r.map((v,i)=>cell(v,L[i])).join('')}${F[j].map(tick).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>
