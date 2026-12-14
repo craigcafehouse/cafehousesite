@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Craig Niven: why is it taking so long?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: first person, a diagnosis a founder recognises
+   IDEA: a whiteboard session: the loop, the wrong answers, the fix
+   PICTURE: the Wheel of Doom as a ring of six boxes; one cell vs the whole P&L grid
+   COLOUR and TYPE: white, black, cobalt; pink for the loop, as in the original; DM Sans
+   LAYOUT: one column of bands, Sam's pillars in order */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#eef0f6);--soft:light-dark(#5a6070,#a3a9b8);--acc:light-dark(#1240e0,#7d9bff);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d9deea,#262d44);--pink:light-dark(#f6dde6,#3a1f2b);--pinkline:light-dark(#d9a3b6,#7a4157)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1000px;margin:0 auto}
+.band+.band{border-top:1px solid var(--line)}.zone{background:var(--zone)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
+p{margin:0 0 14px;max-width:68ch}.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top .who{font-size:15px;font-weight:600;margin-bottom:clamp(28px,5vw,56px)}
+.top h1{font-size:clamp(34px,6vw,68px);font-weight:700;line-height:1.05}
+.top .ans{font-size:clamp(18px,2.2vw,23px);margin:20px 0 0;max-width:48ch}
+.top .ans strong{color:var(--acc);font-weight:600}
+.top .note{margin-top:28px}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="who">Craig Niven</div>
+  <h1>&ldquo;Why is it taking so long?&rdquo;</h1>
+  <p class="ans">Usually because nobody fully understands the system the business has built. <strong>A lack of system understanding is a lack of confidence.</strong> And that slows everything down.</p>
+  <p class="note">Last updated 14 December 2026</p>
+</div></header>
+
+<style>
+.ring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 12px}
+.node{background:var(--pink);border:1px solid var(--pinkline);border-radius:6px;padding:14px;font-weight:600;font-size:15px;line-height:1.35;display:flex;gap:10px;align-items:flex-start}
+.node b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;display:grid;place-items:center}
+.core{border:2px dashed var(--acc);border-radius:6px;padding:14px;display:grid;place-items:center;text-align:center;font-weight:700;color:var(--acc);font-size:16px;line-height:1.3}
+.blank{visibility:hidden}
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;margin:20px 0 0;padding-left:20px;font-size:15px}
+@media(max-width:700px){.ring{grid-template-columns:minmax(0,1fr)}.ring .blank{display:none}.ring .core{order:-1}.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band zone"><div class="wrap">
+  <h2>The Wheel of Doom</h2>
+  <p>Most growing businesses I walk into are stuck in the same loop. Nobody chose it. It builds up one patch at a time.</p>
+  <div class="ring" aria-label="A loop of six steps">
+    <div class="node"><b>6</b>It becomes a problem when it breaks</div>
+    <div class="node"><b>1</b>It takes time to explain the complexity or the problem</div>
+    <div class="node"><b>2</b>Nobody is motivated to discuss and understand it</div>
+    <div class="node"><b>5</b>Complexity grows and reliability gets worse</div>
+    <div class="core">Lack of system understanding = lack of confidence</div>
+    <div class="node"><b>3</b>No discussion or agreement on a fix or a strategy</div>
+    <div class="blank"></div>
+    <div class="node"><b>4</b>A patch is stitched over the problem, or it's ignored</div>
+    <div class="blank"></div>
+  </div>
+  <p class="note">And round again.</p>
+  <p style="margin-top:22px;font-weight:600">What it looks like day to day</p>
+  <ul class="ex">
+    <li>Revenue reporting nobody trusts.</li>
+    <li>Six weekly dashboards, and still no answer to the basic questions.</li>
+    <li>Reports that are out of date by the time they're ready.</li>
+    <li>Know-how handed on like Chinese whispers as people leave.</li>
+    <li>Nobody can find the supplier contract.</li>
+    <li>Hours spent keeping today's workarounds running.</li>
+  </ul>
+</div></section>
+
+<style>
+.usual{display:grid;gap:0;margin:20px 0 0;padding:0;list-style:none}
+.usual li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.usual .q{font-weight:600}.usual .a{color:var(--soft)}
+@media(max-width:600px){.usual li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.root{margin-top:24px;padding:18px 20px;border-left:4px solid var(--acc);background:var(--zone)}
+.root p{margin:0 0 8px}.root p:last-child{margin:0}
+</style>
+<section class="band"><div class="wrap">
+  <h2>The usual answers don't break the loop</h2>
+  <ul class="usual">
+    <li><span class="q">&ldquo;We need new tech.&rdquo; &ldquo;Change supplier.&rdquo;</span><span class="a">The answer is almost never a new system. A new tool on top of a process nobody understands is another patch.</span></li>
+    <li><span class="q">&ldquo;Bring in an agency.&rdquo;</span><span class="a">An agency is hired to move one number. Some overcomplicate the fix to justify the fee. Sometimes the answer is simple.</span></li>
+    <li><span class="q">&ldquo;Just implement AI.&rdquo;</span><span class="a">Automation only works when someone understands the process end to end. Otherwise each person automates their own piece of a broken whole.</span></li>
+    <li><span class="q">&ldquo;It'll take 12 months.&rdquo;</span><span class="a">Some of it will. A lot of it won't. There are always quick wins.</span></li>
+  </ul>
+  <div class="root">
+    <p><strong>Why it keeps happening:</strong> we've been trained to judge hard metrics and isolated performance.</p>
+    <p>It's the doorman fallacy. Judge a role by its most visible task, cut it, and lose everything else it quietly did.</p>
+  </div>
+</div></section>
+
+<style>
+.grids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:22px}
+.gbox h3{font-size:19px;margin-bottom:12px}.gbox.me h3{color:var(--acc)}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:10px;border-radius:8px;border:1px solid var(--line)}
+.gbox.me .g{border:2px solid var(--acc);border-radius:22px}
+.c{aspect-ratio:1.6;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--soft)}
+.c.hit{background:var(--acc);color:#fff;border-color:var(--acc)}
+.gbox.me .c{background:color-mix(in srgb,var(--acc) 22%,transparent);border-color:color-mix(in srgb,var(--acc) 40%,transparent);color:var(--acc)}
+.gbox p{font-size:15px;margin-top:12px}
+@media(max-width:700px){.grids{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band zone"><div class="wrap">
+  <h2>One cell, or the whole P&amp;L</h2>
+  <p>Think of the P&amp;L as a grid. Each cell is one part of it: subscriber volume, revenue, cost to serve, team time.</p>
+  <div class="grids">
+    <div class="gbox"><h3>An agency</h3><div class="g" id="ga"></div><p>Hired to move one number. If it works, that cell goes up 20%. The rest of the grid stays where it was, problems included.</p></div>
+    <div class="gbox me"><h3>A strategy partner</h3><div class="g" id="gb"></div><p>I look for the inefficiencies that are limiting growth wherever they sit, so the lift shows across the whole P&amp;L.</p></div>
+  </div>
+</div></section>
+
+<style>
+.who3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.card{border:1px solid var(--line);border-radius:6px;padding:18px}
+.card h3{font-size:18px;margin-bottom:10px;color:var(--acc)}
+.card ul{margin:0;padding-left:18px;font-size:15px}.card li{margin-bottom:4px}
+@media(max-width:760px){.who3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>What better looks like</h2>
+  <div class="who3">
+    <div class="card"><h3>For leadership</h3><ul><li>Confidence that the business runs the way they think it does.</li><li>A better-shaped P&amp;L.</li><li>Freedom to invest and take the next opportunity.</li></ul></div>
+    <div class="card"><h3>For the team</h3><ul><li>Clear briefs between teams.</li><li>Quicker responses to requests.</li><li>Less firefighting, and happier collaboration.</li></ul></div>
+    <div class="card"><h3>For the business</h3><ul><li>Agreement on what the problems actually are.</li><li>The agility to respond quickly.</li><li>Room to fix things, not just keep them afloat.</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 26px;padding:0;list-style:none}
+.steps li{counter-increment:s;border-top:3px solid var(--acc);padding-top:12px;font-weight:600}
+.steps li::before{content:counter(s);display:block;font-size:28px;font-weight:700;color:var(--acc);line-height:1;margin-bottom:6px}
+.steps li span{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:4px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+.flow span{background:var(--zone);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.flow i{font-style:normal;color:var(--soft)}
+@media(max-width:700px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band zone"><div class="wrap">
+  <h2>How I break the circle</h2>
+  <p>You can't break the circle by working on the circle alone. I start with where the business wants to be, ask whether it has what it needs to get there, and if not, what's limiting it. Then four steps:</p>
+  <ol class="steps">
+    <li>Understand its complexities<span>From the people who run it every day.</span></li>
+    <li>Build familiarity<span>So leadership and the team see the same system.</span></li>
+    <li>Improve its reliability<span>Fix what's there and set a new baseline.</span></li>
+    <li>Move forward<span>Agree the fix and the strategy, together.</span></li>
+  </ol>
+  <h3 style="font-size:20px">Process before AI</h3>
+  <p style="margin-top:10px">First ask whether a process should exist. Then which parts of it should. Only then, how to automate it.</p>
+  <div class="flow"><span>Individual know-how</span><i>&rarr;</i><span>Shared knowledge</span><i>&rarr;</i><span>Documented process</span><i>&rarr;</i><span>Automation</span></div>
+</div></section>
+
+<style>
+.wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin-top:18px;padding:0;list-style:none}
+.wins li{padding:12px 0;border-bottom:1px solid var(--line)}
+.wins b{display:block}.wins span{color:var(--soft);font-size:15px}
+@media(max-width:600px){.wins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>It doesn't take 12 months to feel the difference</h2>
+  <p>From a recent operational review: quick wins for the first 30 days, with no budget.</p>
+  <ul class="wins">
+    <li><b>Dual sign-off on month-end figures</b><span>One person prepares, another checks. About two hours a month.</span></li>
+    <li><b>An error feedback loop</b><span>Every error logged with its root cause and sent back to whoever created it.</span></li>
+    <li><b>A 10-minute weekly operations stand-up</b><span>Critical errors, emerging patterns, upcoming risks.</span></li>
+    <li><b>Document the top three &ldquo;if I'm not here&rdquo; processes</b><span>So know-how stops living in one person's head.</span></li>
+    <li><b>A three-tier crisis classification</b><span>Turns reactive chaos into a structured response.</span></li>
+    <li><b>A standard client meeting template</b><span>What we covered, decisions made, actions agreed.</span></li>
+  </ul>
+</div></section>
+
+<style>
+.vnav{display:flex;gap:10px;flex-wrap:wrap}
+.vnav a{display:inline-block;min-width:64px;text-align:center;padding:12px 20px;border-radius:6px;border:2px solid var(--acc);color:var(--acc);font-weight:600;text-decoration:none}
+.vnav a[aria-current]{background:var(--acc);color:#fff}
+</style>
+<nav class="band" aria-label="Versions"><div class="wrap vnav"><a href="../">V1</a><a href="../v2/">V2</a><a href="./" aria-current="page">V3</a></div></nav>
+
+<script>
+{
+const cells=n=>Array.from({length:12},(_,i)=>`<div class="c${n===i?' hit':''}">${n===i?'+20%':(n<0?'+':'')}</div>`).join('');
+document.getElementById('ga').innerHTML=cells(6);
+document.getElementById('gb').innerHTML=cells(-1);
+}
+</script>
+</body>
+</html>
