@@ -42,29 +42,14 @@ p{margin:0 0 14px;max-width:68ch}.note{font-size:13px;color:var(--soft)}
 </div></header>
 
 <style>
-.ring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 12px}
-.node{background:var(--pink);border:1px solid var(--pinkline);border-radius:6px;padding:14px;font-weight:600;font-size:15px;line-height:1.35;display:flex;gap:10px;align-items:flex-start}
-.node b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;display:grid;place-items:center}
-.core{border:2px dashed var(--acc);border-radius:6px;padding:14px;display:grid;place-items:center;text-align:center;font-weight:700;color:var(--acc);font-size:16px;line-height:1.3}
-.blank{visibility:hidden}
+.wheel{margin:24px 0 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px}.wheel img{display:block;width:100%;height:auto}
 .ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;margin:20px 0 0;padding-left:20px;font-size:15px}
-@media(max-width:700px){.ring{grid-template-columns:minmax(0,1fr)}.ring .blank{display:none}.ring .core{order:-1}.ex{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.ex{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band zone"><div class="wrap">
   <h2>The Wheel of Doom</h2>
   <p>Most growing businesses I walk into are stuck in the same loop. Nobody chose it. It builds up one patch at a time.</p>
-  <div class="ring" aria-label="A loop of six steps">
-    <div class="node"><b>6</b>It becomes a problem when it breaks</div>
-    <div class="node"><b>1</b>It takes time to explain the complexity or the problem</div>
-    <div class="node"><b>2</b>Nobody is motivated to discuss and understand it</div>
-    <div class="node"><b>5</b>Complexity grows and reliability gets worse</div>
-    <div class="core">Lack of system understanding = lack of confidence</div>
-    <div class="node"><b>3</b>No discussion or agreement on a fix or a strategy</div>
-    <div class="blank"></div>
-    <div class="node"><b>4</b>A patch is stitched over the problem, or it's ignored</div>
-    <div class="blank"></div>
-  </div>
-  <p class="note">And round again.</p>
+  <figure class="wheel"><img src="wheel-of-doom.png" width="2200" height="1440" alt="The Wheel of Doom: a loop of six steps around the idea that a lack of system understanding is a lack of confidence. 1. It takes time to explain the complexity or the problem. 2. Nobody is motivated to discuss and understand it. 3. No discussion or agreement on a fix or a strategy. 4. A patch is stitched over the problem, or it's ignored. 5. Complexity grows and reliability gets worse. 6. It becomes a problem when it breaks. Then round again."></figure>
   <p style="margin-top:22px;font-weight:600">What it looks like day to day</p>
   <ul class="ex">
     <li>Revenue reporting nobody trusts.</li>
